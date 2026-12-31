@@ -3,7 +3,7 @@ Code accompanying A gauge-invariant clustering coefficient for complex-weighted 
 
 Code_Complex_Bipartite_Networks.ipynb contains network generation, the clustering coefficient and its two factors (Proposition 3.8), the open-path visibility, the hop-count and apparent distances, the experiments, and Figures 3–6.
 
-# Use
+## Use
 
 ```bash
 pip install -r requirements.txt
